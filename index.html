@@ -157,6 +157,7 @@
   const nextTalkActions = document.querySelector("#nextTalkActions");
   const nextTalkAbstract = document.querySelector("#nextTalkAbstract");
   let nextTalk = null;
+  let seasonComplete = false;
 
   function pad(value, length = 2) {
     return String(value).padStart(length, "0");
@@ -174,8 +175,9 @@
     nextTalk = findNextTalk();
 
     if (!nextTalk) {
+      seasonComplete = true;
       if (countdown) countdown.innerHTML = '<div class="countdown-unit"><strong>Season complete</strong><span>next season to be announced</span></div>';
-      if (nextTalkDetails) nextTalkDetails.innerHTML = '<strong>Next season to be announced</strong>';
+      if (nextTalkDetails) nextTalkDetails.innerHTML = '<strong>Happy holidays, see you in 2027!</strong>';
       if (nextTalkActions) nextTalkActions.innerHTML = '<a class="pill" href="season.html">schedule</a>';
       if (nextTalkAbstract) nextTalkAbstract.hidden = true;
       return;
@@ -206,6 +208,8 @@
   function updateCountdown() {
     if (!countdown) return;
     if (!nextTalk || Date.now() >= nextTalk.start.getTime() + 60 * 60 * 1000) {
+      // Once the season is over, draw the box once; redrawing it on every tick replaces the button mid-click.
+      if (!nextTalk && seasonComplete) return;
       renderNextTalk();
       if (!nextTalk) return;
     }

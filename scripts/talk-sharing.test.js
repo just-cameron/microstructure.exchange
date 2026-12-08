@@ -56,7 +56,7 @@ test("an open homepage advances both presenter and complete visible abstract aft
     vm.runInContext("updateCountdown()",context);
   }
   assert.equal(elements.nextTalkAbstract.hidden,true);
-  assert.ok(elements.nextTalkDetails.innerHTML.includes("Next season to be announced"));
+  assert.ok(elements.nextTalkDetails.innerHTML.includes("Happy holidays, see you in 2027!"));
 });
 
 test("publication fails when a scheduled talk has no abstract", async () => {
@@ -97,6 +97,6 @@ test("the homepage's no-JavaScript Next webinar box matches each talk and the se
     if (talk.paperUrl) assert.ok(box.actions.includes(escape(talk.paperUrl)));
   }
   const complete = JSON.parse(readFileSync(new URL("../.deploy/public/talks/home-complete.json", import.meta.url)));
-  assert.ok(complete.details.includes("Next season to be announced"));
+  assert.ok(complete.details.includes("Happy holidays, see you in 2027!"));
   assert.equal(complete.abstractHidden, true);
 });
