@@ -30,7 +30,10 @@ routes = [
   { pattern = "microstructure.exchange/api/submission", zone_name = "microstructure.exchange" },
   { pattern = "microstructure.exchange/api/admin/submissions-export.csv", zone_name = "microstructure.exchange" },
   { pattern = "microstructure.exchange/tme-paper-assessment-2026*", zone_name = "microstructure.exchange" },
-  { pattern = "microstructure.exchange/tme-paper-submission*", zone_name = "microstructure.exchange" }
+  { pattern = "microstructure.exchange/tme-paper-submission*", zone_name = "microstructure.exchange" },
+  # Catch-all so pages still load when a link carries a query string (e.g. ?utm_source=...);
+  # the exact patterns above do not match those URLs.
+  { pattern = "microstructure.exchange/*", zone_name = "microstructure.exchange" }
 ]
 
 [assets]
