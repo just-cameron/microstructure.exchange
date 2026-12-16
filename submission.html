@@ -1,33 +1,34 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <base href="/">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Winter 2027 Call for Papers | The Microstructure Exchange</title>
-    <meta name="description" content="Submit your paper for the Winter 2027 sessions of The Microstructure Exchange by December 15, 2026 at 11:59 p.m. EST.">
+    <title>Winter 2027 Submissions Closed | The Microstructure Exchange</title>
+    <meta name="description" content="Submissions for Winter 2027 are closed.">
   <!-- Social preview -->
   <link rel="canonical" href="https://microstructure.exchange/submission">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="The Microstructure Exchange">
-  <meta property="og:title" content="Winter 2027 Call for Papers | The Microstructure Exchange">
-  <meta property="og:description" content="Submit your paper for the Winter 2027 sessions of The Microstructure Exchange by December 15, 2026 at 11:59 p.m. EST.">
+  <meta property="og:title" content="Winter 2027 Submissions Closed | The Microstructure Exchange">
+  <meta property="og:description" content="Submissions for Winter 2027 are closed.">
   <meta property="og:url" content="https://microstructure.exchange/submission">
-  <meta property="og:image" content="https://microstructure.exchange/winter-2027-submissions.png">
+  <meta property="og:image" content="https://microstructure.exchange/social-preview.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Winter 2027 call for papers. Deadline: December 15, 2026 at 11:59 p.m. EST.">
+  <meta property="og:image:alt" content="The Microstructure Exchange">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Winter 2027 Call for Papers | The Microstructure Exchange">
-  <meta name="twitter:description" content="Submit your paper for the Winter 2027 sessions of The Microstructure Exchange by December 15, 2026 at 11:59 p.m. EST.">
-  <meta name="twitter:image" content="https://microstructure.exchange/winter-2027-submissions.png">
-  <meta name="twitter:image:alt" content="Winter 2027 call for papers. Deadline: December 15, 2026 at 11:59 p.m. EST.">
+  <meta name="twitter:title" content="Winter 2027 Submissions Closed | The Microstructure Exchange">
+  <meta name="twitter:description" content="Submissions for Winter 2027 are closed.">
+  <meta name="twitter:image" content="https://microstructure.exchange/social-preview.png">
+  <meta name="twitter:image:alt" content="The Microstructure Exchange">
   <!-- End social preview -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="submission.css">
+
   </head>
   <body>
     <header class="topbar">
@@ -41,7 +42,6 @@
         <div class="navlinks">
           <a href="index.html">Home</a>
           <a href="season.html">Schedule</a>
-          <a class="active-nav" href="submission.html">Call for Papers</a>
           <a href="about.html">About</a>
           <a href="award.html">WRDS-TME Prize</a>
           <a href="resources.html">Resources</a>
@@ -50,80 +50,11 @@
       </nav>
     </header>
 
-    <section class="site-header shell">
-      <div>
-        <p class="eyebrow">Call for papers</p>
-        <h1>Paper Submission</h1>
-        <p><strong>Winter 2027 submission deadline:</strong> <time datetime="2026-12-15T23:59:00-05:00">December 15, 2026 at 11:59 p.m. EST</time></p>
-        <p class="lede">Submit an anonymous PDF for consideration in the upcoming TME webinar season.</p>
-      </div>
-      <div class="status-panel" id="statusPanel">
-        <span class="status-dot" aria-hidden="true"></span>
-        <span id="statusText">Ready for submission</span>
-      </div>
-    </section>
-
-    <main>
-      <form class="submission-form" id="submissionForm">
-        <section class="form-section">
-          <h2>Paper</h2>
-          <label for="title">Paper title</label>
-          <input id="title" name="title" type="text" required maxlength="300" autocomplete="off">
-
-          <label for="abstract">Abstract</label>
-          <textarea id="abstract" name="abstract" required maxlength="3500" rows="8" autocomplete="off"></textarea>
-          <p class="hint">Please paste the paper abstract. This helps us prepare the public schedule if the paper is accepted.</p>
-
-          <label class="upload-label" for="paper">Upload anonymous paper PDF</label>
-          <div class="dropzone" id="paperDropzone" role="button" tabindex="0" aria-label="Choose or drop anonymous paper PDF">
-            <input id="paper" name="paper" type="file" required accept=".pdf,application/pdf">
-            <strong>Drop your PDF here</strong>
-            <span>or click to choose a file</span>
-            <small id="paperFileName">No file selected</small>
-          </div>
-          <p class="hint">Maximum file size: 10MB. Please upload a PDF only, and make sure the paper is anonymous.</p>
-        </section>
-
-        <section class="form-section">
-          <h2>Submitting Author</h2>
-          <div class="field-grid">
-            <div>
-              <label for="submitterName">Name</label>
-              <input id="submitterName" name="submitterName" type="text" required maxlength="160" autocomplete="name">
-            </div>
-            <div>
-              <label for="submitterEmail">Email</label>
-              <input id="submitterEmail" name="submitterEmail" type="email" required maxlength="200" autocomplete="email">
-            </div>
-          </div>
-        </section>
-
-        <section class="form-section">
-          <div class="section-row">
-            <h2>Co-authors</h2>
-            <button class="secondary-button" id="addCoauthorButton" type="button">Add co-author</button>
-          </div>
-          <div class="coauthors" id="coauthors"></div>
-          <p class="hint">We use co-author names and emails only to check reviewer conflicts of interest. Leave this section blank for a single-authored paper.</p>
-        </section>
-
-        <div class="submit-panel form-section">
-          <div>
-            <p class="consent-note">Papers may be exposed to AI tools during the review process. By submitting your paper, you consent to this use.</p>
-            <p class="form-message" id="formMessage" role="status"></p>
-          </div>
-          <button class="primary-button" id="submitButton" type="submit">Submit paper</button>
-        </div>
-      </form>
-
-      <section class="confirmation" id="confirmation" hidden>
-        <h2>Submission received</h2>
-        <p id="confirmationText"></p>
-        <p>Your paper has been submitted successfully. Thank you for sending it to TME.</p>
-        <p class="hint">Please keep this confirmation number for your records.</p>
-      </section>
+    <main class="shell">
+      <p class="eyebrow">Winter 2027</p>
+      <h1>Submissions are closed</h1>
+      <p>Thank you to everyone who submitted a paper.</p>
+      <a href="season.html">View the webinar schedule</a>
     </main>
-
-    <script src="submission.js"></script>
   </body>
 </html>

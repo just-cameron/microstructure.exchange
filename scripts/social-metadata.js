@@ -16,8 +16,8 @@ export function addSocialMetadata(directory) {
     const safeTitle = title.replaceAll('"', "&quot;");
     const submission = page === "submission.html";
     const url = `${origin}/${submission ? "submission" : page === "index.html" ? "" : page}`;
-    const image = `${origin}/${submission ? "winter-2027-submissions.png" : "social-preview.png"}`;
-    const alt = submission ? "Winter 2027 call for papers. Deadline: December 15, 2026 at 11:59 p.m. EST." : "TME — Microstructure Exchange Webinar Series. Market structure webinars.";
+    const image = `${origin}/social-preview.png`;
+    const alt = "TME — Microstructure Exchange Webinar Series. Market structure webinars.";
     const tags = `
   <!-- Social preview -->
   <link rel="canonical" href="${url}">
