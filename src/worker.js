@@ -1,3 +1,4 @@
+import { winterReviews } from "./winter-reviews.js";
 import { upcomingPreview } from "./talk-sharing.js";
 
 const VOTE_ROUTE_PREFIX = "/tme-best-paper-vote-2026";
@@ -18,6 +19,9 @@ export default {
     const path = normalizePath(url.pathname);
 
     try {
+      if (url.pathname === "/review-2027/review" || /^\/review-2027\/paper\/\d+\.pdf$/.test(url.pathname)) {
+        return await winterReviews(request, env, url.pathname, sha256Hex);
+      }
       if ((url.pathname === "/" || url.pathname === "/index.html") && ["GET", "HEAD"].includes(request.method)) {
         return await upcomingPreview(request, env);
       }
