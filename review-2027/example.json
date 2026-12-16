@@ -1,0 +1,71 @@
+{
+  "vocab": {
+    "Methodology": [
+      "Empirical",
+      "Theory",
+      "Experimental"
+    ],
+    "Markets": [
+      "Equities",
+      "Corporate bonds",
+      "Government bonds",
+      "Municipal bonds",
+      "Money markets and repo",
+      "Foreign exchange",
+      "Options",
+      "Futures",
+      "Swaps and other derivatives",
+      "ETFs",
+      "Commodities",
+      "Cryptocurrencies and digital assets",
+      "Prediction markets"
+    ],
+    "Mechanisms": [
+      "Limit order books",
+      "OTC markets and dealer intermediation",
+      "Auctions",
+      "Dark pools and internalization",
+      "Decentralized finance and AMMs",
+      "Blockchain protocols and MEV",
+      "Clearing and settlement"
+    ],
+    "Topics": [
+      "Price discovery",
+      "Information and adverse selection",
+      "Liquidity and trading costs",
+      "Market making and inventory",
+      "Search and bargaining",
+      "High-frequency trading and latency",
+      "Algorithmic and optimal execution",
+      "Retail trading",
+      "Institutional trading",
+      "Investor behaviour",
+      "Arbitrage and limits to arbitrage",
+      "Regulation and market design",
+      "Financial stability and systemic risk",
+      "Market fragmentation",
+      "Exchange competition",
+      "Order routing and best execution",
+      "Fees and rebates",
+      "Transparency and market data",
+      "Tick sizes and priority rules",
+      "Short selling and securities lending",
+      "Financial intermediaries",
+      "Manipulation and market integrity",
+      "Funding liquidity and collateral",
+      "Payments and tokenization"
+    ]
+  },
+  "papers": {
+    "1": "Liquidity at the Opening Bell",
+    "2": "When Dealers Share Inventory Risk",
+    "3": "Trading Costs Across Digital Asset Venues",
+    "4": "Price Discovery in Closing Auctions"
+  },
+  "keywords": [
+    "Empirical",
+    "Equities",
+    "Price discovery",
+    "Limit order books"
+  ]
+}

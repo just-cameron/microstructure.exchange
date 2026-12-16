@@ -28,3 +28,11 @@ if (existsSync(join(root, "slides"))) cpSync(join(root, "slides"), join(outputDi
 // Retain published talk pages when the current season is replaced.
 if (existsSync(join(root, "talks"))) cpSync(join(root, "talks"), join(outputDir, "talks"), { recursive: true });
 await buildTalkSharing(outputDir);
+
+// Only shell files and fictional examples belong in the public review directory.
+const reviewDir = join(outputDir, "review-2027");
+mkdirSync(join(reviewDir, "demo"), {recursive: true});
+for (const file of ["index.html", "assessment.css", "review.js", "example.json",
+  "demo/index.html", "demo/1.pdf", "demo/2.pdf", "demo/3.pdf", "demo/4.pdf"]) {
+  cpSync(join(root, "review-2027", file), join(reviewDir, file));
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Winter 2027 Session Paper Assessment | TME</title><link rel="stylesheet" href="/review-2027/assessment.css"><link rel="icon" href="data:,"></head>
+<body>
+<header class="site-header">
+<div><p class="eyebrow">The Microstructure Exchange <span>Demo</span></p>
+<h1>Winter 2027 Session Paper Assessment</h1>
+<p class="reviewer-line" id="welcome"></p>
+</div>
+<button id="remove" hidden>Remove me from the list of reviewers</button>
+</header>
+<main>
+<div id="bar" role="status"><span id="status">Checking your link…</span><button hidden id="retry" class="secondary-button">Retry</button></div>
+<div hidden id="content">
+<section class="assessment">
+<h2>Your Assigned Papers</h2>
+<div class="papers" id="papers"></div>
+</section>
+<section id="comments">
+<h2><label for="comment">Comments for the organizers</label></h2>
+<p id="optional" class="lede">No comments are expected.</p>
+<textarea id="comment" rows="3" maxlength="2000" aria-describedby="optional"></textarea>
+</section>
+<section id="profile"><h2>Your Keywords</h2><p class="lede">We use these keywords to match you with future papers. Select or clear any keyword to update your profile.</p>
+<div id="groups"></div></section></div>
+<dialog id="confirm"><h2>Leave the reviewer list?</h2><p>This simulates removal in your browser only. You can rejoin with this link. Your test ratings will be kept.</p><form method="dialog"><button class="secondary-button">Cancel</button> <button class="primary-button" value="remove">Remove me</button></form></dialog>
+</main><script type="module" src="/review-2027/review.js"></script></body></html>
